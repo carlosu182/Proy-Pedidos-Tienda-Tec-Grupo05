@@ -1,0 +1,18 @@
+﻿services:
+  agenda-clara:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: agenda-clara
+    ports:
+      - "3001:3000"
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      DB_PATH: /data/agenda-clara.db
+    volumes:
+      - agenda_clara_data:/data
+    restart: unless-stopped
+
+volumes:
+  agenda_clara_data:

@@ -64,3 +64,19 @@ El tablero real debe mantenerse sincronizado con las actividades, responsables y
 El historial también contiene commits funcionales y de estilos, pero no se asignan a una persona en esta sección sin contrastar el autor individual del commit. La autoría de commits no demuestra por sí sola que la persona ejecutara pruebas manuales ni que revisara/aprobara una PR.
 
 La asignación final de RF01–RF10 debe contrastarse con el autor de cada commit que modificó el código correspondiente y con el tablero real. No se atribuyen aprobaciones o revisiones que no aparezcan registradas.
+
+## Ejecución con Docker
+
+Agenda Clara dispone de una configuración containerizada mediante Docker y Docker Compose.
+
+- Frontend: http://localhost:3001
+- API Health: http://localhost:3001/api/health
+- Documentación técnica: [docs/docker.md](docs/docker.md)
+- Evidencias: [Evidencias_Docker](Evidencias_Docker/)
+
+Para construir y ejecutar:
+
+```bash
+docker compose build
+docker compose up -d
+docker compose ps
